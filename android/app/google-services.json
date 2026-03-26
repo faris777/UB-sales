@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "573154019950",
+    "project_id": "sales-app-ethiopia",
+    "storage_bucket": "sales-app-ethiopia.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:573154019950:android:59d135d3219a11038cf47f",
+        "android_client_info": {
+          "package_name": "com.example.ubaa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDd_toxbeYQbees3knkK_1AUqHZuN-wTPM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

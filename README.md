@@ -183,17 +183,6 @@ Update the rates in `incentive_calculator.dart` to match your business rules.
 
 ---
 
-## 🗺️ Areas Covered
-
-| Area | Distributor |
-|------|-------------|
-| Area 1 / Burayu | ABEL BEKELE JOGORA |
-| Area 2 / Lafto | GETAHUN GASHE TADESSE |
-| Area 3 / Akaki Kality | TIKUR WEHA TRADING ONE MEMBER |
-| Area 4 / Yeka/Bole | HBAS TRADING PLC |
-| Area 5 / Lideta | ANABONI P.L.C |
-
----
 
 ## 🔒 Security Notes
 
